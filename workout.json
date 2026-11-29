@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-23",
-  "kind": "other",
-  "title": "Move + Agility",
-  "subtitle": "30 min",
+  "date": "2026-11-29",
+  "kind": "gym",
+  "title": "HIIT Circuit",
+  "subtitle": "60 min",
   "sections": [
-    {"type": "warmup", "title": "Warm Up", "lines": ["Easy jog @ 3min", "Leg swings @ 10/side"]},
-    {"type": "main", "title": "Mobility - 2 rds", "lines": ["90/90 hips @ 8/side", "Lunge + reach @ 6/side", "Thoracic rot @ 8/side"]},
-    {"type": "main", "title": "Agility - 4 rds", "lines": ["Lat shuffle @ 20s", "T-drill @ 3 reps", "Skater hops @ 10/side"], "rest": "45s walk"},
-    {"type": "cooldown", "title": "Cool Down", "lines": ["Pigeon @ 60s/side", "Hamstring fold @ 60s"]}
+    {"type": "warmup", "title": "Warm Up", "lines": ["Row easy @ 5mins", "Dynamic drills @ 5min"]},
+    {"type": "main", "title": "Power - 6 rounds", "lines": ["KB swing @ 40s", "Squat jump @ 40s", "DB push press @ 40s"], "rest": "75s walk"},
+    {"type": "main", "title": "Agility - 6 rounds", "lines": ["Lat shuffle @ 40s", "Skater hops @ 40s", "Fast feet @ 40s"], "rest": "75s walk"},
+    {"type": "cooldown", "title": "Cool Down", "lines": ["Walk + stretch @ 5min", "Pigeon @ 60s/side"]}
   ]
 }
