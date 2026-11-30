@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "kind": "gym",
-  "title": "HIIT Circuit",
-  "subtitle": "60 min",
+  "title": "Core Crusher",
+  "subtitle": "50 min",
   "sections": [
-    {"type": "warmup", "title": "Warm Up", "lines": ["Row easy @ 5mins", "Dynamic drills @ 5min"]},
-    {"type": "main", "title": "Power - 6 rounds", "lines": ["KB swing @ 40s", "Squat jump @ 40s", "DB push press @ 40s"], "rest": "75s walk"},
-    {"type": "main", "title": "Agility - 6 rounds", "lines": ["Lat shuffle @ 40s", "Skater hops @ 40s", "Fast feet @ 40s"], "rest": "75s walk"},
-    {"type": "cooldown", "title": "Cool Down", "lines": ["Walk + stretch @ 5min", "Pigeon @ 60s/side"]}
+    {"type": "warmup", "title": "Warm Up", "lines": ["Rowing @ 6mins", "Inchworm @ 8"]},
+    {"type": "main", "title": "A - 4 rounds", "lines": ["KB swing @ 20", "DB thruster @ 10", "V-sit @ 40sec"]},
+    {"type": "main", "title": "B - 4 rounds", "lines": ["DB RDL @ 10/side", "Row sprint @ 250m", "Plank @ 45sec"]},
+    {"type": "cooldown", "title": "Cool Down", "lines": ["5 min stretch"]}
   ]
 }
