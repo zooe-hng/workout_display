@@ -1,12 +1,12 @@
 {
   "date": "2026-11-30",
   "kind": "run",
-  "title": "Speed and Power",
+  "title": "Speed + Power",
   "subtitle": "2.2 miles | 35 mins",
   "sections": [
-    {"type": "warmup", "title": "Warm Up", "lines": ["10 min", "@ 11:30-13:00/mi"]},
-    {"type": "main", "title": "Drills", "lines": ["A-skips + bounds", "3×30m"], "rest": "30s walk"},
-    {"type": "main", "title": "Hill Sprints", "lines": ["8×15s @ max effort", "6-8% grade"], "rest": "Walk down + 60s"},
-    {"type": "cooldown", "title": "Cool Down", "lines": ["10 min", "@ 12:30-14:00/mi"]}
+    {"type": "warmup", "title": "Speed + Power", "lines": ["10 min", "@ 11:30-13:00/mi"]},
+    {"type": "main", "title": "Speed + Power", "lines": ["A-skips + bounds", "3×30m"], "rest": "30s walk"},
+    {"type": "main", "title": "Speed + Power", "lines": ["8×15s @ max effort", "6-8% grade"], "rest": "Walk down + 60s"},
+    {"type": "cooldown", "title": "Speed + Power", "lines": ["10 min", "@ 12:30-14:00/mi"]}
   ]
 }
