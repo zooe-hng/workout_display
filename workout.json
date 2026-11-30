@@ -1,12 +1,12 @@
 {
   "date": "2026-11-30",
   "kind": "run",
-  "title": "Going the Distance",
-  "subtitle": "4.3 miles | 48 mins",
+  "title": "Speed and Power",
+  "subtitle": "2.2 miles | 35 mins",
   "sections": [
-    {"type": "warmup", "title": "Warm Up", "lines": ["8 min", "@ 11:30-13:00/mi"]},
-    {"type": "main", "title": "Strides", "lines": ["4×100m @ 0:30"], "rest": "walk back"},
-    {"type": "main", "title": "5K Pace Reps", "lines": ["4×1000m @ 8:00", "6:00 each (9:39/mi)"], "rest": "2min easy jog"},
-    {"type": "cooldown", "title": "Cool Down", "lines": ["8 min", "@ 12:30-14:00/mi"]}
+    {"type": "warmup", "title": "Warm Up", "lines": ["10 min", "@ 11:30-13:00/mi"]},
+    {"type": "main", "title": "Drills", "lines": ["A-skips + bounds", "3×30m"], "rest": "30s walk"},
+    {"type": "main", "title": "Hill Sprints", "lines": ["8×15s @ max effort", "6-8% grade"], "rest": "Walk down + 60s"},
+    {"type": "cooldown", "title": "Cool Down", "lines": ["10 min", "@ 12:30-14:00/mi"]}
   ]
 }
