@@ -1,12 +1,12 @@
 {
   "date": "2026-11-30",
   "kind": "gym",
-  "title": "Core Crusher",
+  "title": "Power Hour",
   "subtitle": "50 min",
   "sections": [
-    {"type": "warmup", "title": "Warm Up", "lines": ["Rowing @ 6mins", "Inchworm @ 8"]},
-    {"type": "main", "title": "A - 4 rounds", "lines": ["KB swing @ 20", "DB thruster @ 10", "V-sit @ 40sec"]},
-    {"type": "main", "title": "B - 4 rounds", "lines": ["DB RDL @ 10/side", "Row sprint @ 250m", "Plank @ 45sec"]},
+    {"type": "warmup", "title": "Warm Up", "lines": ["Rowing @ 5mins", "Goblet squat @ 10"]},
+    {"type": "main", "title": "A - 5 rounds", "lines": ["KB swing @ 15", "DB push press @ 8/side", "Squat jump @ 10"]},
+    {"type": "main", "title": "B - 4 rounds", "lines": ["DB snatch @ 6/side", "Row sprint @ 20sec", "Burpee @ 8"]},
     {"type": "cooldown", "title": "Cool Down", "lines": ["5 min stretch"]}
   ]
 }
