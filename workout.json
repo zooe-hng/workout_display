@@ -1,15 +1,13 @@
 {
   "date": "2026-11-30",
-  "kind": "swim",
-  "title": "Free Endurance",
-  "subtitle": "3650 m | 75 mins",
+  "kind": "other",
+  "title": "Home Vinyasa",
+  "subtitle": "20 min",
   "sections": [
-    {"type": "warmup", "title": "Warm Up", "lines": ["400m easy @ aerobic", "4×50 build @ 1:05"]},
-    {"type": "main", "title": "Drill", "lines": ["6×75m @ 1:50"]},
-    {"type": "main", "title": "Kick", "lines": ["4×100m @ 2:15"]},
-    {"type": "main", "title": "Pull", "lines": ["4×200m @ 3:50"]},
-    {"type": "main", "title": "Main", "lines": ["8×100m @ 1:50"]},
-    {"type": "main", "title": "Sprint", "lines": ["8×50m @ 1:00"], "rest": "~15s rest"},
-    {"type": "cooldown", "title": "Cool Down", "lines": ["200m @ aerobic"]}
+    {"type": "warmup", "title": "Warm Up", "lines": ["Cat-cow @ 1 min", "Down dog @ 5 breaths"]},
+    {"type": "main", "title": "Sun Salute A", "lines": ["Flow @ 4 rounds", "1 breath per move"]},
+    {"type": "main", "title": "Standing", "lines": ["Warrior I-II-III @ 5/side", "Chair + twist @ 5/side"]},
+    {"type": "main", "title": "Floor", "lines": ["Low lunge @ 5 breaths/side", "Pigeon @ 1 min/side"]},
+    {"type": "cooldown", "title": "Cool Down", "lines": ["Savasana @ 3 min"]}
   ]
 }
