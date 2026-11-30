@@ -1,12 +1,13 @@
 {
   "date": "2026-11-30",
-  "kind": "run",
-  "title": "Speed + Power",
-  "subtitle": "2.2 miles | 35 mins",
+  "kind": "gym",
+  "title": "Pain Cave",
+  "subtitle": "45 min",
   "sections": [
-    {"type": "warmup", "title": "Warm Up", "lines": ["10 min", "@ 11:30-13:00/mi"]},
-    {"type": "main", "title": "Drills", "lines": ["A-skips + bounds", "3×30m"], "rest": "30s walk"},
-    {"type": "main", "title": "Hill Sprints", "lines": ["8×15s @ max effort", "6-8% grade"], "rest": "Walk down + 60s"},
-    {"type": "cooldown", "title": "Cool Down", "lines": ["10 min", "@ 12:30-14:00/mi"]}
+    {"type": "warmup", "title": "Warm Up", "lines": ["Rowing @ 5mins", "Leg press @ 15 light"]},
+    {"type": "main", "title": "A - 4 rounds", "lines": ["Leg press @ 12", "Chest press @ 10", "Lat pulldown @ 12"]},
+    {"type": "main", "title": "B - 3 rounds", "lines": ["Seated row @ 12", "Leg curl @ 12", "Shoulder press @ 10"]},
+    {"type": "main", "title": "C - 3 rounds", "lines": ["Cable crunch @ 15", "Leg raise @ 12", "Rowing @ 250m"]},
+    {"type": "cooldown", "title": "Cool Down", "lines": ["5 min stretch"]}
   ]
 }
